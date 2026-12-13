@@ -1,0 +1,10 @@
+venv/
+**/venv/
+node_modules/
+**/node_modules/
+.env
+**/.env
+notes_db/
+**/notes_db/
+__pycache__/
+**/__pycache__/
