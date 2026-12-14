@@ -1,0 +1,35 @@
+# Python virtual environments
+venv/
+**/venv/
+.venv/
+**/.venv/
+
+# Node modules
+node_modules/
+**/node_modules/
+
+# Environment variables
+.env
+**/.env
+.env.*
+!.env.example
+
+# Notes database
+notes_db/
+**/notes_db/
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Task files
+tasks.txt
+**/tasks.txt
+
+# CrewAI generated files
+.crewai/
+**/.crewai/
+
+# Git backup
+.git_backup/
